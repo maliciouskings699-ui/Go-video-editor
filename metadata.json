@@ -1,0 +1,6 @@
+{
+  "name": "Go",
+  "description": "Cloudy modern offline-first video editor with CapCut-style multi-track timeline, offline rendering, and Gemini Island glow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

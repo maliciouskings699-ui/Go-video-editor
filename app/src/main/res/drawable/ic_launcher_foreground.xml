@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Gemini Island: Floating cloudy base mist -->
+    <path
+        android:pathData="M32,70 C36,66 44,66 50,68 C56,65 66,65 72,69 C76,71 78,74 74,76 C68,78 40,78 34,76 C30,74 30,71 32,70 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="32"
+                android:startY="68"
+                android:endX="78"
+                android:endY="78"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#4038BDF8" />
+                <item android:offset="0.5" android:color="#800284C7" />
+                <item android:offset="1.0" android:color="#200369A1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Gemini Island: Aerodynamic floating island body -->
+    <path
+        android:pathData="M27,58 L40,68 L68,68 L81,58 L76,52 L32,52 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="27"
+                android:startY="52"
+                android:endX="81"
+                android:endY="68"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#0284C7" />
+                <item android:offset="0.5" android:color="#0369A1" />
+                <item android:offset="1.0" android:color="#0C4A6E" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Gemini Island: Island Top Surface (Glowing crystal plateau) -->
+    <path
+        android:pathData="M32,52 L54,47 L76,52 L54,56 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="32"
+                android:startY="47"
+                android:endX="76"
+                android:endY="56"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#38BDF8" />
+                <item android:offset="0.5" android:color="#E0F2FE" />
+                <item android:offset="1.0" android:color="#7DD3FC" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Video Play Symbol (Go Video Engine) embedded above Island -->
+    <path
+        android:pathData="M48,34 L66,44 L48,54 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.2">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="48"
+                android:startY="34"
+                android:endX="66"
+                android:endY="54"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#38BDF8" />
+                <item android:offset="0.5" android:color="#0EA5E9" />
+                <item android:offset="1.0" android:color="#0284C7" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Gemini Twin Sparkle Star (North) -->
+    <path
+        android:fillColor="#BAE6FD"
+        android:pathData="M54,23 C54,26 56,28 59,28 C56,28 54,30 54,33 C54,30 52,28 49,28 C52,28 54,26 54,23 Z" />
+
+    <!-- Secondary Gemini Sparkle (East) -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M73,34 C73,36 74,37 76,37 C74,37 73,38 73,40 C73,38 72,37 70,37 C72,37 73,36 73,34 Z" />
+
+    <!-- Tertiary Gemini Sparkle (West) -->
+    <path
+        android:fillColor="#7DD3FC"
+        android:pathData="M35,39 C35,40.5 36,41.5 37.5,41.5 C36,41.5 35,42.5 35,44 C35,42.5 34,41.5 32.5,41.5 C34,41.5 35,40.5 35,39 Z" />
+</vector>
